@@ -2,9 +2,7 @@
   "profile": {
     "name": "Akiisqt",
     "handle": "@Akiisqt",
-    "tagline": "Computer Science Student @MSOE ✦ Looking for Opportunities ✦ ",
-    "email": "aki@devours.rocks",
-    "location": "Milwaukee, WI"
+    "tagline": "Computer Science Student @MSOE ✦ Looking for Opportunities ✦ "
   },
   "window_title": "github.com/Akiisqt/Akiisqt/README.md",
   "cat_ascii": [
@@ -108,24 +106,10 @@
       "color": "violet"
     }
   ],
-  "music": {
-    "channel_url": "https://music.youtube.com/@Akiisqt",
-    "fallback_playlist": "Late 90s/Early 2000s Rock",
-    "fallback_genre": "Alternative Rock / Nu-Metal"
-  },
   "osu": {
-    "username": "Akiisqt",
-    "user_id": 19621847
+    "username": "Akiisqt"
   },
   "steam": {
-    "custom_url": "akiisqt",
-    "profile_url": "https://steamcommunity.com/id/akiisqt/"
-  },
-  "links": {
-    "github": "https://github.com/Akiisqt",
-    "osu": "https://osu.ppy.sh/users/19621847",
-    "youtube_music": "https://music.youtube.com/@Akiisqt",
-    "linkedin": "https://linkedin.com/in/Akiisqt",
-    "discord": "https://discord.com/users/485987127809671168"
+    "custom_url": "akiisqt"
   }
 }

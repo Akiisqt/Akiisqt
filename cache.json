@@ -2,19 +2,11 @@
   "github": {
     "username": "Akiisqt",
     "followers": 1,
-    "repositories": 10,
-    "stars": 0,
-    "commits": 296,
-    "contributions": 123,
+    "repositories": 24,
+    "stars": 1,
+    "commits": 510,
+    "contributions": 433,
     "monthly_contributions": [
-      [
-        "Nov",
-        11
-      ],
-      [
-        "Dec",
-        0
-      ],
       [
         "Jan",
         0
@@ -53,11 +45,19 @@
       ],
       [
         "Oct",
-        31
+        43
+      ],
+      [
+        "Nov",
+        309
+      ],
+      [
+        "Dec",
+        0
       ]
     ],
-    "pull_requests": 15,
-    "issues": 7
+    "pull_requests": 54,
+    "issues": 67
   },
   "osu": {
     "global_rank": 752809,
@@ -69,34 +69,35 @@
   },
   "steam": {
     "level": 66,
-    "games_count": 174,
+    "games_count": 181,
     "top_games": [
       "Overwatch\u00ae",
-      "Counter-Strike 2"
+      "Factorio",
+      "Lethal Company"
     ]
   },
   "youtube_music": {
-    "track": "Leave Out All The Rest",
-    "artist": "Linkin Park",
+    "track": "Song 2",
+    "artist": "Blur",
     "artists_hours": [
       [
-        "The Presidents of The United States of America",
-        6
-      ],
-      [
-        "Linkin Park",
-        5
+        "Dead Kennedys",
+        3
       ],
       [
         "Red Hot Chili Peppers",
         4
       ],
       [
-        "U2",
-        2
+        "Daft Punk",
+        3
       ],
       [
-        "Bob Marley",
+        "blink-182",
+        1
+      ],
+      [
+        "System of A Down",
         1
       ]
     ]
