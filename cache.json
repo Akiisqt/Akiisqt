@@ -77,27 +77,27 @@
     ]
   },
   "youtube_music": {
-    "track": "Pull My Strings",
-    "artist": "Dead Kennedys",
+    "track": "Song 2",
+    "artist": "Blur",
     "artists_hours": [
       [
-        "Dead Kennedys",
-        3
-      ],
-      [
         "Red Hot Chili Peppers",
-        3
-      ],
-      [
-        "Daft Punk",
-        3
+        5
       ],
       [
         "System of A Down",
         1
       ],
       [
-        "blink-182",
+        "Daft Punk",
+        2
+      ],
+      [
+        "Dead Kennedys",
+        1
+      ],
+      [
+        "Nirvana",
         1
       ]
     ]
