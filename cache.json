@@ -68,12 +68,12 @@
     "level": "56.83"
   },
   "steam": {
-    "level": 66,
+    "level": 67,
     "games_count": 181,
     "top_games": [
       "Overwatch\u00ae",
-      "Counter-Strike 2",
-      "Factorio"
+      "Factorio",
+      "Lethal Company"
     ]
   },
   "youtube_music": {
@@ -82,11 +82,15 @@
     "artists_hours": [
       [
         "Linkin Park",
-        4
+        5
       ],
       [
         "Red Hot Chili Peppers",
         5
+      ],
+      [
+        "Limp Bizkit",
+        3
       ],
       [
         "System of A Down",
@@ -95,10 +99,6 @@
       [
         "blink-182",
         1
-      ],
-      [
-        "Limp Bizkit",
-        2
       ]
     ]
   }
