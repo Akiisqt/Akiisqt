@@ -77,28 +77,28 @@
     ]
   },
   "youtube_music": {
-    "track": "The Priest",
-    "artist": "Limp Bizkit",
+    "track": "Joey",
+    "artist": "The Dead South",
     "artists_hours": [
       [
         "Linkin Park",
         5
       ],
       [
-        "Red Hot Chili Peppers",
-        5
+        "Limp Bizkit",
+        4
       ],
       [
-        "Limp Bizkit",
+        "Red Hot Chili Peppers",
         3
       ],
       [
-        "System of A Down",
+        "Korn",
         2
       ],
       [
-        "blink-182",
-        1
+        "The Dead South",
+        2
       ]
     ]
   }
