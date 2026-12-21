@@ -77,27 +77,27 @@
     ]
   },
   "youtube_music": {
-    "track": "Joey",
-    "artist": "The Dead South",
+    "track": "Soldier, Poet, King",
+    "artist": "The Oh Hellos",
     "artists_hours": [
       [
         "Limp Bizkit",
-        4
+        3
       ],
       [
         "Korn",
-        3
+        2
       ],
       [
         "Red Hot Chili Peppers",
-        3
-      ],
-      [
-        "Linkin Park",
         2
       ],
       [
         "The Dead South",
+        1
+      ],
+      [
+        "Daft Punk",
         2
       ]
     ]
