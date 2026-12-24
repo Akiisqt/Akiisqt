@@ -77,27 +77,27 @@
     ]
   },
   "youtube_music": {
-    "track": "Soldier, Poet, King",
-    "artist": "The Oh Hellos",
+    "track": "One More Time (Radio Edit)",
+    "artist": "Daft Punk",
     "artists_hours": [
-      [
-        "Limp Bizkit",
-        3
-      ],
-      [
-        "Korn",
-        2
-      ],
       [
         "Gorillaz",
         1
       ],
       [
-        "Linkin Park",
+        "Daft Punk",
+        2
+      ],
+      [
+        "Limp Bizkit",
         1
       ],
       [
-        "Daft Punk",
+        "Korn",
+        1
+      ],
+      [
+        "The Dead South",
         1
       ]
     ]
