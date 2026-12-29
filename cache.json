@@ -77,11 +77,15 @@
     ]
   },
   "youtube_music": {
-    "track": "One More Time (Radio Edit)",
-    "artist": "Daft Punk",
+    "track": "Guilty All the Same (feat. Rakim)",
+    "artist": "Linkin Park",
     "artists_hours": [
       [
         "Linkin Park",
+        2
+      ],
+      [
+        "Red Hot Chili Peppers",
         2
       ],
       [
@@ -89,15 +93,11 @@
         1
       ],
       [
-        "Red Hot Chili Peppers",
-        1
-      ],
-      [
         "Frank Sinatra",
         1
       ],
       [
-        "Daft Punk",
+        "Ken Ashcorp",
         1
       ]
     ]
