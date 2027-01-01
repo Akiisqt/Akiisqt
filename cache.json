@@ -8,10 +8,6 @@
     "contributions": 442,
     "monthly_contributions": [
       [
-        "Jan",
-        0
-      ],
-      [
         "Feb",
         0
       ],
@@ -54,6 +50,10 @@
       [
         "Dec",
         9
+      ],
+      [
+        "Jan",
+        0
       ]
     ],
     "pull_requests": 54,
@@ -77,15 +77,19 @@
     ]
   },
   "youtube_music": {
-    "track": "Guilty All the Same (feat. Rakim)",
+    "track": "Leave Out All The Rest",
     "artist": "Linkin Park",
     "artists_hours": [
       [
         "Linkin Park",
-        3
+        5
       ],
       [
         "Red Hot Chili Peppers",
+        2
+      ],
+      [
+        "blink-182",
         2
       ],
       [
@@ -93,11 +97,7 @@
         1
       ],
       [
-        "Frank Sinatra",
-        1
-      ],
-      [
-        "Ken Ashcorp",
+        "Foo Fighters",
         1
       ]
     ]
